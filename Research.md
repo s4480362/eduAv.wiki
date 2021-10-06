@@ -8,4 +8,4 @@ Immersion and the illusion of presence in virtual reality:
 DOI: 10.1111/bjop.12305
 
 Contagious yawning in virtual reality is affected by actual, but not simulated, social presence:
-DOI: 
+DOI: 10.1038/s41598-018-36570-2
