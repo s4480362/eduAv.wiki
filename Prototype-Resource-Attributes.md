@@ -12,3 +12,6 @@ Tablet:
 
 Agree (& Disagreee):
 'From thenounproject.com/coquet_adrien/'
+
+Teacher Stock Video:
+'From pexels.com/video/a-man-writing-mathematical-equation-on-a-blackboard-3196292/'
