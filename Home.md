@@ -28,4 +28,4 @@ final iteration of the eduAv prototype was developed.
 
 ### References
 
-See references wiki page
+See research wiki page
