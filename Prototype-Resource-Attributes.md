@@ -6,3 +6,6 @@ Background:
 
 Microphone (& Mute):
 'From thenounproject.com/iconsguru/'
+
+Tablet:
+'From 1001freedownloads.com/free-clipart/tablet-2-2'
