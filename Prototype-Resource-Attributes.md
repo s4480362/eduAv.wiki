@@ -1,4 +1,4 @@
-#Icons
+# Icons
 Exit:
 'image: Flaticon.com'
 
