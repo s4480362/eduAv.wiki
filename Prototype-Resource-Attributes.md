@@ -3,3 +3,6 @@ Exit:
 
 Background:
 'From pngtree.com'
+
+Microphone (& Mute):
+'From thenounproject.com/iconsguru/'
