@@ -9,3 +9,6 @@ Microphone (& Mute):
 
 Tablet:
 'From 1001freedownloads.com/free-clipart/tablet-2-2'
+
+Agree (& Disagreee):
+'From thenounproject.com/coquet_adrien/'
