@@ -1,5 +1,6 @@
 ### Conference poster & Promotional Material:
 https://github.com/s4480362/eduAv/blob/main/eduAv%20Poster%20DECO3500%20s4480362.pdf
+https://github.com/s4480362/eduAv/blob/main/eduAv%20Business%20Cards%20DECO3500%20s4480362.pdf
 
 
 ### Link to the prototype instructions:
