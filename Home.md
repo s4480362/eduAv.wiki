@@ -26,14 +26,25 @@ From peer reviews paper research, it was determined webcams easily detract from 
 
 ### Process
 
+Peer reviewed papers in the domain of eLearning were thoroughly researched to determine possible problem spaces. The proved an effective method, an abundance of research was found that concluded that online webcam streaming is not the optimal solution in facilitating social presence and effective eLearning. There however was minimal design work into a solution. 
+
 ![Social Presence Graph 2](https://github.com/s4480362/eduAv/blob/main/Social%20Presence%20Graph%201.png)
 
-Peer reviewed papers in the domain of eLearning were thoroughly researched to determine possible problem spaces. Interviews and probes were then utilised to corroborate the chosen problem space of social presence in eLearning. The first prototype was developed and user tested for the first stand up. From these learnings a new iteration of the prototype was developed and user tested for the second stand up. From staff advice and user testing findings, the
-final iteration of the eduAv prototype was developed.
+I conducted interviews and sent probes with high school graduates currently undergraduate students to corroborate the initial justification for my specific design opportunities. I attempted to diversify the cultural backgrounds and fields of studies of the participants. I would have ideally diversified the ages of my participants more; however, it was considered adequate to interview just undergraduate students to avoid the additional ethical cautions interviewing students of youth. The most significant learnings from each of the conducted interviews have bene identified and analysed.
+
+My user testing was focused on the eduAv itself, as this is a new addition to the already wide-spread solution of online classrooms. It was determined maximising the social presence delivery of the eduAvs themselves would maximise the social presence of the online classroom environment. 
+
+The first prototype was developed the first stand up. This was an early paper prototype to gain insight from how users reacted to building their own eduAv. After user testing, users communicated the idea was definitely feasible and it was an enjoyable experience. staff suggestions from the stand up were further investigated through peer reviewed papers. I determined it was important to keep the available choices as human-like as possible to maximise social presence delivery on my platform.
+
+From these learnings a new iteration of the prototype was developed and user tested for the second stand up with added features and functionality for users to build their own eduAv. Official data was collected to determine the effectiveness of social presence facilitation as seen in the below column charts. 
 
 ![eduAv Social presence facilitated by Personal Likeness](https://github.com/s4480362/eduAv/blob/main/eduAv%20Social%20presence%20facilitated%20by%20Personal%20Likeness.png)
 
 ![eduAv Social presence facilitated by Number Choices](https://github.com/s4480362/eduAv/blob/main/eduAv%20Social%20presence%20facilitated%20by%20Number%20Choices.png)
+
+Python code functionality was also created to prompt users through the build eduAv process, and also features the required class structure to store eduAv objects and all relevant attributes and get() and set() methods. 
+
+The final iteration of the eduAv prototypes was developed, including the full online classroom application.
 
 ### References
 
