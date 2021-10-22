@@ -15,7 +15,7 @@ https://github.com/s4480362/eduAv/blob/main/edUAv%20Build_App%20Final%20Prototyp
 https://github.com/s4480362/eduAv/blob/main/edUAv%20Classroom_App%20Final%20Prototype%20DECO3500%20s4480362.pptx
 
 
-### Summary: what is the problem/opportunity space and how did you address it?
+### Problem Space
 The uptake of online technology has unlocked the possibility of accessing virtual space online, as you would access physical space in the real word. Social and mobile technologies have allowed for synchronous communication even when others are physically distant. 
 
 Designers must now optimise their virtual space platforms to best replicate and facilitate the social interacts society is accustomed to. Social presence is an essential factor in this,
@@ -30,4 +30,5 @@ final iteration of the eduAv prototype was developed.
 
 ### References
 
-See research wiki page
+Please visit the research wiki page:
+https://github.com/s4480362/eduAv/wiki/Research
