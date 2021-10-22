@@ -1,3 +1,13 @@
+### Analysis
+Please refer to the below documents for peer reviewd paper analysis, and for self-conductd research analysis:
+
+https://github.com/s4480362/eduAv/blob/main/A%20Domain%20Research%20-%2044803625.pdf
+
+https://github.com/s4480362/eduAv/blob/main/Anti-Social_Social_Presence_DECO3500_Concept_Proposal.pdf
+
+https://github.com/s4480362/eduAv/blob/main/eduAv%20Prototype%20Interview%20Results.xlsx
+
+
 ### References
 Gallup, A., Vasilyev, D., Anderson, N., & Kingstone, A. (2019). Contagious yawning in virtual reality is affected by actual, but not simulated, social presence. Scientific Reports, 9(1). https://doi.org/10.1038/s41598-018-36570-2
 
